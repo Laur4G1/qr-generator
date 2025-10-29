@@ -1,0 +1,12 @@
+FastAPI
+uvicorn
+boto3
+qrcode
+Pillow
+python-dotenv
+pytest
+pytest-asyncio
+httpx
+moto
+black
+flake8

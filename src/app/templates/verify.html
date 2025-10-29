@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificación de Empleado</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        .employee-info {
+            margin: 20px 0;
+        }
+        .employee-info img {
+            max-width: 100%;
+            border-radius: 50%;
+        }
+        .status {
+            font-weight: bold;
+            color: green;
+        }
+        .inactive {
+            color: red;
+        }
+        .verified {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 1.2em;
+            color: #4CAF50;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Información del Empleado</h1>
+        <div class="employee-info">
+            <img src="{{ photo_url }}" alt="Foto de {{ name }}">
+            <p><strong>Nombre:</strong> {{ name }}</p>
+            <p><strong>Cargo:</strong> {{ role }}</p>
+            <p><strong>ID de Empleado:</strong> {{ employee_id }}</p>
+            <p class="status {{ 'inactive' if status != 'active' else '' }}">
+                <strong>Estado:</strong> {{ status }}
+            </p>
+        </div>
+        <div class="verified">
+            <p>Verificado por xyxy</p>
+        </div>
+    </div>
+</body>
+</html>
